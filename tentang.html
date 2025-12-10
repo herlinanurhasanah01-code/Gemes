@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tentang – Penyinaran Matahari Indonesia</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('active');
+          // kalau mau cuma sekali muncul, habis itu stop observe:
+          // observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.2 });
+
+    document.querySelectorAll('.reveal').forEach(el => {
+      observer.observe(el);
+    });
+  });
+</script>
+
+<body>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html">
+                <div class="logo"><i class="fa-solid fa-sun"></i></div>
+                <div>
+                    <h1>Tentang Kami</h1>
+                    <p class="tag">Data GHI • Analisis • Indonesia</p>
+                </div>
+            </a>
+
+            <nav class="main-nav" id="mainNav">
+                <a href="index.html">Beranda</a>
+                <a href="map.html">Fitur</a>
+                <a href="belajar.html" class="active">Informasi</a> 
+                <a href="tentang.html">Tentang</a>
+            </nav>
+
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="hero about-hero" style="background-image: url('assets/image/tentang.jpg'); background-size: cover; background-position: center;">
+            <div class="container hero-inner">
+                <div class="hero-text">
+                    <h2>Tentang Kami</h2>
+                    <p>Platform analisis penyinaran matahari Indonesia berbasis data GHI (Global Horizontal Irradiance).</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="about-company">
+            <div class="about-company-inner">
+                <!-- Kalau punya logo GEMAS taruh di sini -->
+                <!-- <img src="assets/logo-gemas.png" alt="Logo GEMAS" class="about-company-logo"> -->
+
+                <h3 class="about-company-title">GEMES</h3>
+
+                <p>
+                    <strong>GEMES (GEnerasi MEnuju Surya)</strong> adalah platform inovatif yang bergerak di bidang
+                    analisis data klimatologi, pemetaan geospasial, dan pengembangan Energi Baru Terbarukan (EBT).
+                    Platform ini didirikan sebagai respons terhadap kebutuhan mendesak akan data penyinaran matahari
+                    yang akurat dan mudah diakses di Indonesia.
+                </p>
+                <p>
+                    Dengan menggabungkan keahlian di bidang Data Science, Meteorologi, dan Web Development, GEMAS hadir
+                    untuk menjembatani kesenjangan informasi antara data satelit yang kompleks dengan kebutuhan praktis
+                    implementasi energi surya di lapangan.
+                </p>
+            </div>
+        </section>
+        
+        <!-- ===== PEMANFAATAN + VISI DENGAN BACKGROUND FOTO ===== -->
+        <section class="pemanfaat-visi-bg">
+          <div class="pemanfaat-visi-inner">
+
+            <!-- Pemanfaatan GHI (layout lama, cuma dipindah ke dalam wrapper) -->
+            <section class="about-box">
+              <h3>Pemanfaatan Data Global Horizontal Irradiance (GHI)</h3>
+
+              <div class="about-grid">
+                <div class="about-card">
+                  <i class="fa-solid fa-solar-panel"></i>
+                  <h4>Energi Surya</h4>
+                  <p>Menentukan potensi wilayah untuk pembangunan PLTS dan sistem energi terbarukan.</p>
+                </div>
+
+                <div class="about-card">
+                  <i class="fa-solid fa-chart-line"></i>
+                  <h4>Perencanaan Infrastruktur</h4>
+                  <p>Digunakan untuk estimasi produksi listrik dan desain sistem panel surya.</p>
+                </div>
+
+                <div class="about-card">
+                  <i class="fa-solid fa-cloud-sun"></i>
+                  <h4>Penelitian Iklim</h4>
+                  <p>Mendukung studi pemanasan permukaan, cuaca, dan perubahan iklim di Indonesia.</p>
+                </div>
+
+                <div class="about-card">
+                  <i class="fa-solid fa-seedling"></i>
+                  <h4>Pertanian</h4>
+                  <p>Radiasi matahari memengaruhi fotosintesis, pertumbuhan tanaman, dan produktivitas.</p>
+                </div>
+
+                <div class="about-card">
+                  <i class="fa-solid fa-landmark"></i>
+                  <h4>Kebijakan Energi</h4>
+                  <p>Memperkuat perumusan strategi energi nasional berbasis energi bersih.</p>
+                </div>
+              </div>
+            </section>
+
+            <!-- Visi (layout lama juga, cuma dipindah ke dalam wrapper) -->
+            <section class="about-box visi-box">
+              <h3>Visi</h3>
+              <p>
+                <strong>GEMES (GEnerasi MEnuju Surya)</strong> menjadi platform strategis yang mengintegrasikan teknologi,
+                data lingkungan, dan analisis energi surya untuk mempercepat transisi energi nasional, memberikan
+                rekomendasi berbasis ilmiah bagi pemangku kepentingan, serta mendukung pengembangan infrastruktur PLTS
+                yang efisien dan berkelanjutan di Indonesia.
+              </p>
+            </section>
+
+          </div>
+        </section>
+        
+            
+       <section class="tujuan-wrapper">
+    <div class="tujuan-section">
+        <h3 class="tujuan-title">Tujuan</h3>
+
+        <div class="tujuan-item reveal">
+            <div class="tujuan-icon-wrap">
+                <i class="fa-solid fa-database"></i>
+            </div>
+            <p>Menyediakan akses data historis penyinaran matahari pada tiap Provinsi.</p>
+        </div>
+
+        <div class="tujuan-item reveal">
+            <div class="tujuan-icon-wrap">
+                <i class="fa-solid fa-map"></i>
+            </div>
+            <p>Menampilkan peta interaktif yang mudah dipahami.</p>
+        </div>
+
+        <div class="tujuan-item reveal">
+            <div class="tujuan-icon-wrap">
+                <i class="fa-solid fa-chart-line"></i>
+            </div>
+            <p>Memberikan insight dan analisis tren penyinaran.</p>
+        </div>
+
+        <div class="tujuan-item reveal">
+            <div class="tujuan-icon-wrap">
+                <i class="fa-solid fa-user-graduate"></i>
+            </div>
+            <p>Membantu perencana energi, peneliti, dan masyarakat umum.</p>
+        </div>
+    </div>
+</section>
+
+
+<section class="about-box team-box">
+  <h3>Founder</h3>
+
+  <div class="about-grid team-grid">
+    <div class="about-card team-card">
+      <img src="assets/image/herlina3.jpg" alt="Foto Herlina" class="team-photo">
+      <h4 class="team-name">Herlina Nurhasanah</h4>
+      <p class="team-nim">12823015</p>
+    </div>
+
+    <div class="about-card team-card">
+      <img src="assets/image/bene.jpg" alt="Foto Benedict" class="team-photo">
+      <h4 class="team-name">Benedict Lincoln H.M Sitorus</h4>
+      <p class="team-nim">12823019</p>
+    </div>
+
+    <div class="about-card team-card">
+      <img src="assets/image/rully.jpg" alt="Foto Rully" class="team-photo">
+      <h4 class="team-name">Rully Dwi Nugraha Dasyura</h4>
+      <p class="team-nim">12823022</p>
+    </div>
+
+    <div class="about-card team-card">
+      <img src="assets/image/cen.jpg" alt="Foto Xeniorita" class="team-photo">
+      <h4 class="team-name">Xeniorita Herwindo</h4>
+      <p class="team-nim">12823062</p>
+    </div>
+
+    <div class="about-card team-card">
+      <img src="assets/image/salsa.jpg" alt="Foto Salsabila" class="team-photo">
+      <h4 class="team-name">Salsabila Effendi</h4>
+      <p class="team-nim">12823066</p>
+    </div>
+  </div>
+
+              <div class="about-box">
+                <h3>Kontak & Kontribusi</h3>
+                <p>
+                    Proyek ini bersifat terbuka untuk pengembangan lebih lanjut.
+                    Jika ingin berkontribusi, memberikan feedback, atau bekerjasama:
+                </p>
+                <p><strong>Email:</strong> support@penyinaranmatahari.id</p>
+            </div>
+</section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div>© 2025 GEMES • Data GHI Nasional</div>
+            <div class="socials">
+                <a href="https://www.instagram.com/atmosphairaitb?igsh=bHN5cGNhdzFtbzF6"><i class="fab fa-instagram"></i></a>
+                <a href="https://youtu.be/meaDDhg_3hI?si=rpJN1PkwazhUhmSx"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+    </footer>
+
+
+</body>
+</html>
+

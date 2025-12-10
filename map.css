@@ -1,0 +1,202 @@
+   #map {
+       width: 100%;
+       height: 300px;
+       border-radius: 14px;
+       overflow: hidden;
+       margin-bottom: 20px;
+       box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+   }
+
+   /* PANEL MODERN */
+   .panel {
+       background: #ffffff;
+       padding: 20px;
+       border-radius: 14px;
+       box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+       margin-top: 20px;
+   }
+
+   .prov-name {
+       font-size: 20px;
+       font-weight: 700;
+       color: #0f172a;
+   }
+
+   .loader {
+       display: inline-block;
+       padding: 6px 10px;
+       background: #eef;
+       color: #003;
+       border-radius: 8px;
+       font-size: 13px;
+   }
+
+   /* GRID BARU: KIRI CHART - KANAN STATS */
+   .content-grid {
+       display: grid;
+       grid-template-columns: 60% 40%;
+       gap: 20px;
+       margin-top: 20px;
+   }
+
+   /* KIRI: CHART CARD */
+   .chart-card {
+       background: #fff;
+       border-radius: 14px;
+       padding: 16px;
+       box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);
+   }
+
+   #chart {
+       width: 100%;
+       height: 340px;
+   }
+
+   /* KANAN: STATS KOTAK */
+   .stats-box {
+       background: #fff;
+       border-radius: 14px;
+       padding: 16px;
+       box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);
+   }
+
+   .stats {
+       display: flex;
+       flex-direction: column;
+       gap: 14px;
+   }
+
+   .stat-card {
+       background: linear-gradient(135deg, #ffffff, #f6faff);
+       padding: 14px;
+       border-radius: 12px;
+       box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04);
+   }
+
+   .stat-card .label {
+       font-size: 13px;
+       color: #6b7280;
+   }
+
+   .stat-card .value {
+       font-size: 20px;
+       font-weight: 700;
+       margin-top: 6px;
+       color: #0f172a;
+   }
+
+   .explain {
+       margin-top: 22px;
+       background: #ffffff;
+       padding: 20px 22px;
+       border-radius: 14px;
+       box-shadow: 0 8px 22px rgba(0, 0, 0, 0.06);
+       border: 1px solid #f1f5f9;
+       color: #0f172a;
+       font-size: 15px;
+       line-height: 1.55;
+   }
+
+   .explain strong {
+       font-weight: 700;
+       color: #0f172a;
+       font-size: 16px;
+   }
+
+   .explain ul {
+       margin: 10px 0 0 0;
+       padding-left: 18px;
+   }
+
+   .explain ul li {
+       margin-bottom: 6px;
+       padding: 6px 10px;
+       background: #f8fafc;
+       border-radius: 8px;
+       border: 1px solid #e2e8f0;
+       font-size: 14px;
+       color: #334155;
+   }
+
+   .explain ul li strong {
+       color: #0f172a;
+   }
+
+
+   /* RESPONSIVE */
+   @media (max-width: 900px) {
+       .content-grid {
+           grid-template-columns: 1fr;
+       }
+   }
+
+   .leaflet-left {
+       z-index: 20 !important;
+   }
+
+   .leaflet-pane,
+   .leaflet-map-pane canvas {
+       z-index: 15 !important;
+   }
+.map-intro {
+    background: linear-gradient(135deg, #F6FAFF, #FFFFFF);
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+}
+
+.map-highlights {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.highlight-card {
+    flex: 1;
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 15px 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.map-guide {
+    background: #F9FBFF;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+/* Gaya untuk Daftar Statistik Card */
+.stat-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.stat-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 15px;
+    background-color: #f9f9f9;
+    border-radius: 6px;
+    border-left: 4px solid #007bff; /* Warna biru untuk pembeda */
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+.stat-item.summary {
+    background-color: #e9f0f9; /* Warna berbeda untuk rata-rata harian/summary */
+    font-weight: 700;
+    border-left: 4px solid #28a745; /* Warna hijau */
+}
+
+.stat-label {
+    font-size: 0.95em;
+    color: #555;
+}
+
+.stat-value {
+    font-size: 1em;
+    font-weight: 700;
+    color: #212529;
+}
+/* Akhir Gaya untuk Daftar Statistik Card */
